@@ -1,6 +1,6 @@
 # Hi, I'm Shahed 👋
 
-**Computer Programmer | Software & Game Developer**
+**Computer Programmer | Software & Game Developer**<br>
 Fifth-year Computer Science student at Imam Abdulrahman Bin Faisal University, Saudi Arabia.
 
 I build games in Unity, web apps, and embedded systems. I also lead the Game Development Committee at my university's Programming Club, where I organize workshops and talks.
@@ -14,7 +14,6 @@ I build games in Unity, web apps, and embedded systems. I also lead the Game Dev
 | Project | What it is | Built with |
 |---|---|---|
 | [Flappy Monster](https://shahedalswiket-sketch.itch.io/flappymonster) | Flappy-style game, playable in the browser | Unity |
-| [InternTOPGame](https://github.com/shahedalswiket-sketch/InternTOPGame) | Top-down arena shooter with enemy waves, a boss and upgrades | Unity, C# |
 
 ## 💻 Projects
 
